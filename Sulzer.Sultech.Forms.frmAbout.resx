@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="$this.Icon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5TaXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdodAAACAgCAAAAAAAAAAAAAAAPAwAAAP4CAAACAAABAAEAICAQeQAAAADoAgAAFgAAACgAAAAgAAAAQAAAAAEABAAAAAAAgAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAgIAAgAAAAIAAgACAgAAAgICAAMDAwAAAAP8AAP8AAAD//wD/AAAA/wD/AP//AAD///8AAAAAAAAAAAAAAAAEREDEAAAAAAD/h3d3dwAARMRAxAAAAAAP+IiHd3dwAEQEREQAAAAAD/iIh3d3cADMDMzAAAAAAA/4iId3d3AAAAAAAAAAAAAP8IiHd3dwAEREREAAAAAAD/CIh3d3cADMzMxEAAAAAA/wAAAAAAAAAAAARAAAAAAP8IiHd3dwAEREREwAAAAAD/iIh3cHcADMzMzAAAAAAA/4iId3B3AAAAAAAAAAAAAAAAAAAAdwAEREREQAAAAAD/iIh3cHcADMzMzEAAAAAA/4iId3d3AAAAAAxAAAAAAP+IiHd3dwAAAAAMQAAAAAAAAAAAAAAAAAAAAAAAAAAAd3d3iIj/AARAAERAAAAAAHd3d4iI/wAEQEREQAAAAAB3d3eIiP8ABERMBEAAAAAAd3d3iIj/AAzMAAzAAAAAAHd3d4iI/wAAAAAAAAAAAAB3d3eIiP8ABEREREAAAAAAAAAAAAAAAARERERAAAAAAPCIiHd3BwAEQEQEQAAAAADwiIh3dwcADMDMDMAAAAAA8AAAAAAHAAAAAAAAAAAAAP+IgHd3dwAEREREQAAAAAAAAAB3d3cABExEREAAAAAAD/h3d3dwAARARAAAAAAAAAAACHAAAAAEREREQAAAAAAAAAh4AAAAAMzAzMAAAAAAAAAAd4AAAAAAAAAAD/AD4T/gAcE/QADIPwAAyH9AAP//wADAf8AAwD/AAP8/wADAP8AAwH/AAP//wADAP8AAwD/AAP8/wAD/P8AA///AAM4/wADIP8AAwT/AAMc/wAD//8AAwD/AAMA/wADJP8AAyT/AAP//QADAPwAAwD9gAcn/8APAP/4f4j/8D//ws=</value></data><data name="picIcon.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAzAEAAAKJUE5HDQoaCgAAAA1JSERSAAAAIAAAACAIBgAAAHN6evQAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAABSklEQVRYR81Xiw7DIAjcp/tp/bOuuGIoBTmVbjMxfRk5jgPs64WP/VhaZymlzm3b6PmroxrFjZcDIE/GqZ9j/M1z8p4BMBviqnaSxq1737CkdefBhpl+fT2BiF3nPb94bHjaNNAHsc7AxXti4BTd4wCYxgrAYsBj5R6GWGC9FQ0Ae89Xi3p6dwXgqR3PgkQA0ugAAJR+te5kdV6ETQNeyumQsFrtEHhAYn24ascAxAaiFYsArDJMJgc0kB+CnwCQRj1W7GAkhUBuPghgLQ0jicXfzV7Q64pYKR4QoWzFMvXwlmx5mQyAvGZA6YUI1cBjAJAQ+AzEIotWQCKcC0Fk+vO9AaD7cREmdEPV5dDTUeDeRBb8BQO5IeiTxP8FkAhlUcIqYSzAFmskDX0A1jkQi38SAz0A9QQNjYRfM92CMRYkuoX007XgfiJ6A2aPrWvWN1K1AAAAAElFTkSuQmCCCw==</value></data></root>

@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Text1.Text"><value>Prior to any installation, or use of the SULCOL software you have to review and agree to this 
+
+SULCOL LICENSE AGREEMENT
+
+This SULCOL License Agreement ("License") is your proof of license for version 1.0 of the SULCOL software 
+("the Software"). 
+
+1. Grant and Term of License.  Sulzer Chemtech Ltd., 8404 Winterthur, Switzerland grants you a personal, 
+non-exclusive, non-transferable and royalty-free right to install and use the Software.  The Software may be 
+installed on computers or network servers under your control.  This License shall continue in effect until ter-
+minated by Sulzer Chemtech Ltd., but shall terminate immediately at any time you fail to comply with the 
+limitations set forth in this License.
+
+2. Restrictions.  The Software is the property of Sulzer Chemtech Ltd. and/or its licensors and is protected 
+by domestic and international copyright and intellectual property laws and treaty provisions.  All rights to 
+patents, copyrights, trademarks and trade secrets in the Software or any modifications to it shall be and re-
+main in the property of Sulzer Chemtech Ltd. and/or its licensors.  You may not modify, alter, translate, re-
+verse engineer, decompile, disassemble or create derivative works based on the Software, or remove any 
+proprietary notices or labels that it contains. You are permitted, however, to install the Software on more than 
+one computer, to share the unaltered installation software with others (without charge to them) and to make 
+a complete copy of the installed Software for backup purposes.
+
+3. The Information. Sulzer Chemtech Ltd. makes no warranty or representation whatsoever with respect to 
+the calculation, information or the results (the "Information") available through the Software, and you ac-
+knowledge that, among other things, there is an inherent risk that some calculation, information or the results 
+may be inaccurate, incomplete, or inappropriate under applicable law and you agree to assume all such 
+risks.  Additionally, you acknowledge that your use of the Information outside of the operation of the Software 
+is subject to the protection of the applicable domestic and/or international copyright and other intellectual 
+property laws.  
+
+4. Changed Terms.  Sulzer Chemtech Ltd. shall have the right to change or add to the terms of this License 
+at any time and to change, discontinue or impose conditions on any aspect of the SULCOL Software.  Such 
+changes shall be effective upon notification by any means reasonable to give you actual or constructive no-
+tice or upon posting on Sulzer Chemtech Ltd.'s Worldwide Web page (www.sulzerchemtech.com) such 
+amended terms.
+
+5. No Warranties or Liabilities.  You expressly acknowledge and agree that use of this Software is AT 
+YOUR OWN RISK and that the Software is provided "AS IS" without any warranties or conditions whatso-
+ever. SULZER CHEMTECH LTD. (i) DISCLAIMS ANY EXPRESS OR IMPLIED WARRANTIES AS TO THE 
+NONINFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE OF THE 
+SOFTWARE OR THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED OR 
+ERROR-
+FREE; (ii) SHALL IN NO EVENT BE LIABLE TO YOU OR ANYONE ELSE FOR LOSS, INJURY OR DAM-
+AGE CAUSED IN WHOLE OR PART BY, OR FAILURES, DELAYS OR INTERRUPTIONS OF, THE SOFT-
+WARE OR THE SULCOL; (iii) SHALL IN NO EVENT BE LIABLE TO YOU OR ANYONE ELSE FOR ANY 
+DIRECT, CONSEQUENTIAL, INCIDENTAL OR SPECIAL DAMAGES, INCLUDING BUT NOT LIMITED TO 
+ANY LOST PROFITS OR TRADING LOSSES ARISING OUT OF OR RELATING TO THE USE OR IN-
+ABILITY TO USE THE SOFTWARE OR ANY DECISION MADE OR ACTION TAKEN BY YOU IN RELI-
+ANCE ON THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.  THE EN-
+TIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE SOFTWARE IS WITH YOU AND 
+SHOULD IT BE DEFECTIVE, YOU ASSUME THE ENTIRE COST OF SERVICING, REPAIR OR CORREC-
+TION OF SUCH DEFECTS.
+
+6. General.  This License constitutes the entire agreement between you and Sulzer Chemtech Ltd. with re-
+spect to this Software and supersedes any other communication (including  advertising).  If any provision of 
+this License is held unenforceable, that provision shall be enforced to the maximum extent permissible so as 
+to give effect to the intent of this License, and the remainder of this License shall continue in full force and 
+effect.  This License shall be exclusively governed by the laws of Switzerland without reference to its conflict 
+of laws rules.
+
+7. Dispute Resolution.  ANY DISPUTE CONTROVERSY AND CLAIM PURSUANT TO THIS LICENSE 
+SHALL BE SUBJECT TO THE EXCLUSIVE JURISDICTION OF THE ORDINARY COURTS AT ZÜRICH, 
+SWITZERLAND.  Sulzer Chemtech Ltd. shall however be entitled to claim its rights in any court of law hav-
+ing jurisdiction over you.
+</value></data>
+  </root>
